@@ -1,0 +1,1 @@
+READER.dur["dingshi/u6k3"]={"s-kewen-4":30.77,"s-kewen-5":2.72,"s-kewen-6":13.4,"s-kewen-7":26.2,"s-kewen-8":32.1,"s-kewen-9":26.67,"s-kewen-10":33.93,"s-kewen-11":2.95,"s-kewen-12":6.3,"s-kewen-13":22.73,"s-kewen-14":16.35,"s-kewen-15":19.67,"s-kewen-16":26.51,"s-kewen-17":10.4};

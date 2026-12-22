@@ -1,0 +1,1 @@
+READER.dur["chengyu/cy113"]={"s-kewen-2":14.58,"s-kewen-3":32.73,"s-kewen-4":17.32,"s-kewen-5":19.02,"s-kewen-6":25.08};
