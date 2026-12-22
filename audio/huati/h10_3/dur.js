@@ -1,0 +1,1 @@
+READER.dur["huati/h10_3"]={"s-kewen-1":42.42,"s-kewen-2":15.1,"s-kewen-3":29.18,"s-kewen-4":74.71,"s-kewen-6":78.99,"s-kewen-8":60.68,"s-kewen-10":62.82,"s-kewen-12":45.95,"s-kewen-13":30.33,"s-kewen-14":75.18,"s-kewen-15":63.87,"s-kewen-16":48.67,"s-kewen-17":39.6};
