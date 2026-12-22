@@ -1,0 +1,1 @@
+READER.dur["thoidai2/bai10"]={"s-kewen-1":2.22,"s-kewen-10":43.34,"s-kewen-11":2.59,"s-kewen-12":29.36,"s-kewen-13":39.39,"s-kewen-14":48.38,"s-kewen-15":48.12,"s-kewen-16":12.56,"s-kewen-17":30.04,"s-kewen-18":34.95,"s-kewen-19":36.83,"s-kewen-20":52.64,"s-kewen-21":38.01,"s-kewen-3":15.52,"s-kewen-4":26.72,"s-kewen-5":52.87,"s-kewen-6":50.76,"s-kewen-8":25.97,"s-kewen-9":41.8};

@@ -1,0 +1,1 @@
+READER.dur["hsk6b/gk36"]={"s-kewen-2":16.69,"s-kewen-3":35.03,"s-kewen-4":18.39,"s-kewen-5":56.4,"s-kewen-6":32.39,"s-kewen-7":92.55,"s-kewen-8":22.96,"s-kewen-9":6.58};
