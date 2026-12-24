@@ -1,0 +1,1 @@
+READER.dur["cg1/bai01"]={"s-kewen-6":47.1,"s-kewen-8":35.37,"s-kewen-9":31.48,"s-kewen-10":47.62,"s-kewen-17":38.84,"s-kewen-18":24.03,"s-kewen-19":35.68,"s-kewen-20":20.74,"s-kewen-22":13.9,"s-kewen-23":34.95,"s-kewen-25":21.34,"s-kewen-26":36.15,"s-kewen-27":29.81,"s-kewen-28":51.2,"s-kewen-29":35.11,"s-kewen-34":36.73,"s-kewen-35":31.92};
